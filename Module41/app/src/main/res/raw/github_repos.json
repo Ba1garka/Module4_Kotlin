@@ -1,0 +1,37 @@
+[
+  {
+    "id": 123456,
+    "full_name": "JetBrains/kotlin",
+    "description": "The Kotlin Programming Language",
+    "stargazers_count": 48000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 123457,
+    "full_name": "square/okhttp",
+    "description": "Square’s meticulous HTTP client for Java and Kotlin",
+    "stargazers_count": 45000,
+    "language": "Java"
+  },
+  {
+    "id": 123458,
+    "full_name": "bumptech/glide",
+    "description": "An image loading and caching library for Android",
+    "stargazers_count": 34000,
+    "language": "Java"
+  },
+  {
+    "id": 123459,
+    "full_name": "square/retrofit",
+    "description": "A type-safe HTTP client for Android and Java",
+    "stargazers_count": 42000,
+    "language": "Java"
+  },
+  {
+    "id": 123460,
+    "full_name": "google/gson",
+    "description": "A Java serialization/deserialization library",
+    "stargazers_count": 23000,
+    "language": "Java"
+  }
+]

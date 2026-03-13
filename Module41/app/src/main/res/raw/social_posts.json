@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "title": "Beautiful sunset today",
+    "body": "Look at this amazing orange sky! Never seen anything like this.",
+    "avatarUrl": "https://i.pravatar.cc/150?img=1"
+  },
+  {
+    "id": 2,
+    "userId": 2,
+    "title": "New coffee masterclass",
+    "body": "Join us this Saturday for a coffee brewing masterclass!",
+    "avatarUrl": "https://i.pravatar.cc/150?img=2"
+  },
+  {
+    "id": 3,
+    "userId": 3,
+    "title": "Park walk",
+    "body": "Autumn leaves are so beautiful. Best time for photos!",
+    "avatarUrl": "https://i.pravatar.cc/150?img=3"
+  },
+  {
+    "id": 4,
+    "userId": 4,
+    "title": "New recipe",
+    "body": "Apple pie is ready! Sharing recipe in comments.",
+    "avatarUrl": "https://i.pravatar.cc/150?img=4"
+  },
+  {
+    "id": 5,
+    "userId": 5,
+    "title": "Cat of the day",
+    "body": "Look at this fluffy cat I met on the street",
+    "avatarUrl": "https://i.pravatar.cc/150?img=5"
+  },
+  {
+    "id": 6,
+    "userId": 6,
+    "title": "Mountain trip",
+    "body": "Finally reached Elbrus. The views are incredible!",
+    "avatarUrl": "https://i.pravatar.cc/150?img=6"
+  },
+  {
+    "id": 7,
+    "userId": 7,
+    "title": "New book",
+    "body": "Read 'Master and Margarita' for the 10th time. Brilliant!",
+    "avatarUrl": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": 8,
+    "userId": 8,
+    "title": "Gym time",
+    "body": "New workout program. Who's joining me?",
+    "avatarUrl": "https://i.pravatar.cc/150?img=8"
+  },
+  {
+    "id": 9,
+    "userId": 9,
+    "title": "Music evening",
+    "body": "Went to my favorite band concert. Best evening this month!",
+    "avatarUrl": "https://i.pravatar.cc/150?img=9"
+  },
+  {
+    "id": 10,
+    "userId": 10,
+    "title": "DIY renovation",
+    "body": "Painted the living room wall. It's crooked but I did it myself!",
+    "avatarUrl": "https://i.pravatar.cc/150?img=10"
+  },
+  {
+    "id": 11,
+    "userId": 11,
+    "title": "New phone",
+    "body": "Got a new smartphone. The camera is amazing!",
+    "avatarUrl": "https://i.pravatar.cc/150?img=11"
+  },
+  {
+    "id": 12,
+    "userId": 12,
+    "title": "Bike ride",
+    "body": "Rode 20km outside the city. Fresh air, sun, happiness",
+    "avatarUrl": "https://i.pravatar.cc/150?img=12"
+  },
+  {
+    "id": 13,
+    "userId": 13,
+    "title": "Cooking experiment",
+    "body": "Tried making seafood pasta. It turned out delicious!",
+    "avatarUrl": "https://i.pravatar.cc/150?img=13"
+  },
+  {
+    "id": 14,
+    "userId": 14,
+    "title": "Photoshoot",
+    "body": "Finally did professional photos for social media",
+    "avatarUrl": "https://i.pravatar.cc/150?img=14"
+  },
+  {
+    "id": 15,
+    "userId": 15,
+    "title": "Dog park",
+    "body": "My dog found a friend. They've been running for an hour!",
+    "avatarUrl": "https://i.pravatar.cc/150?img=15"
+  },
+  {
+    "id": 16,
+    "userId": 16,
+    "title": "Sunrise yoga",
+    "body": "Tried beach yoga at 6am. Very energizing!",
+    "avatarUrl": "https://i.pravatar.cc/150?img=16"
+  },
+  {
+    "id": 17,
+    "userId": 17,
+    "title": "Board games",
+    "body": "Gathered with friends to play Munchkin. Who's in?",
+    "avatarUrl": "https://i.pravatar.cc/150?img=17"
+  },
+  {
+    "id": 18,
+    "userId": 18,
+    "title": "Gardening",
+    "body": "My tomatoes finally ripened! 5kg harvest",
+    "avatarUrl": "https://i.pravatar.cc/150?img=18"
+  },
+  {
+    "id": 19,
+    "userId": 19,
+    "title": "IT conference",
+    "body": "Learned a lot about Kotlin and Compose at the conference",
+    "avatarUrl": "https://i.pravatar.cc/150?img=19"
+  },
+  {
+    "id": 20,
+    "userId": 20,
+    "title": "Christmas mood",
+    "body": "Already decorated the tree in November. Can't wait for New Year!",
+    "avatarUrl": "https://i.pravatar.cc/150?img=20"
+  }
+]
