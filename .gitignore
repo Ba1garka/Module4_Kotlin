@@ -13,3 +13,14 @@
 # OS files
 Thumbs.db
 .DS_Store
+
+# Игнорировать папки IDE во всех модулях
+**/.idea/
+**/.kotlin/
+**/build/
+**/.gradle/
+**/captures/
+**/*.log
+**/local.properties
+**/.DS_Store
+
