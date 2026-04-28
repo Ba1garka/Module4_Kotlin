@@ -1,0 +1,225 @@
+openapi: 3.0.0
+info:
+  title: Nobel Prize API
+  version: 1.0.0
+  description: API для получения информации о Нобелевских премиях и управления избранным
+servers:
+  - url: http://localhost:8080
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
+security:
+  - bearerAuth: []
+
+paths:
+
+  /auth/login:
+    post:
+      summary: User login
+      security: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - username
+                - password
+              properties:
+                username:
+                  type: string
+                  example: admin
+                password:
+                  type: string
+                  example: admin123
+      responses:
+        '200':
+          description: Successful login
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  token:
+                    type: string
+                  username:
+                    type: string
+                  expiresInMinutes:
+                    type: integer
+        '401':
+          description: Invalid credentials
+
+
+  /prizes:
+    get:
+      summary: Get all prizes
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: List of prizes
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    id:
+                      type: string
+                    awardYear:
+                      type: string
+                    category:
+                      type: string
+                    fullName:
+                      type: string
+                    motivation:
+                      type: string
+                    detailLink:
+                      type: string
+                    laureates:
+                      type: array
+        '401':
+          description: Unauthorized
+
+  /prizes/{year}/{category}:
+    get:
+      summary: Get prize by year and category
+      parameters:
+        - name: year
+          in: path
+          required: true
+          schema:
+            type: string
+          example: "2023"
+        - name: category
+          in: path
+          required: true
+          schema:
+            type: string
+          example: "phy"
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: Prize details
+        '401':
+          description: Unauthorized
+        '404':
+          description: Prize not found
+
+  /prizes/{year}/{category}/laureates:
+    get:
+      summary: Get laureates by prize
+      parameters:
+        - name: year
+          in: path
+          required: true
+          schema:
+            type: string
+          example: "2023"
+        - name: category
+          in: path
+          required: true
+          schema:
+            type: string
+          example: "phy"
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: List of laureates
+        '401':
+          description: Unauthorized
+        '404':
+          description: Prize not found
+
+
+
+  /users/me:
+    get:
+      summary: Get current user profile
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: User profile
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id:
+                    type: integer
+                  username:
+                    type: string
+                  role:
+                    type: string
+        '401':
+          description: Unauthorized
+        '404':
+          description: User not found
+
+  /users/me/prizes:
+    get:
+      summary: Get favorite prizes of current user
+      security:
+        - bearerAuth: []
+      responses:
+        '200':
+          description: List of favorite prizes
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  type: object
+        '401':
+          description: Unauthorized
+
+  /users/me/prizes/{prizeId}:
+    post:
+      summary: Add prize to favorites by ID
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: prizeId
+          in: path
+          required: true
+          schema:
+            type: string
+          example: "2023_phy"
+      responses:
+        '201':
+          description: Added to favorites
+        '401':
+          description: Unauthorized
+        '404':
+          description: Prize not found
+        '409':
+          description: Already in favorites
+
+    delete:
+      summary: Remove prize from favorites
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: prizeId
+          in: path
+          required: true
+          schema:
+            type: string
+          example: "2023_phy"
+      responses:
+        '200':
+          description: Removed from favorites
+        '401':
+          description: Unauthorized
+        '404':
+          description: Prize not found or not in favorites
